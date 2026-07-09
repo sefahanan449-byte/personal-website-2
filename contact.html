@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="./src/output.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Personal Site</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./src/output.css">
 </head>
 <body>
-    <header>
-        <h1>Contact Me</h1>
+    <header  class="bg-gray-900 rounded-xl shadoew-lg p-6">
+        <h1 class="text-4xl font-bold flex items-center gap-3">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none"
+         viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+    </svg>
+    Contact Me
+</h1>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -21,27 +31,28 @@
     <main>
         <article>
             <section>
-                <h2>Send a Message</h2>
+                <h2 class="text-center">Send a Message</h2>
 
                 <form action="#" method="post">
-                    <p>
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="name" required>
-                    </p>
+                    <label>Name</label>
+<input
+    type="text"
+    class="w-full border border-gray-400 rounded-lg p-2 mb-4">
 
-                    <p>
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" required>
-                    </p>
+<label>Email</label>
+<input
+    type="email"
+    class="w-full border border-gray-400 rounded-lg p-2 mb-4">
 
-                    <p>
-                        <label for="message">Message:</label>
-                        <textarea id="message" name="message" rows="5" cols="30" required></textarea>
-                    </p>
+<label>Message</label>
+<textarea
+    class="w-full border border-gray-400 rounded-lg p-2 mb-4"
+    rows="5"></textarea>
 
-                    <p>
-                        <button type="submit">Send</button>
-                    </p>
+<button
+    class="bg-gray-600 text-white px-6 py-2 rounded-lg">
+    Send
+</button>
                 </form>
 
             </section>
